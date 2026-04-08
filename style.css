@@ -1,0 +1,176 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.wiki-container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.wikipedia {
+    font-size: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight:700;
+}
+
+.wikipedia button {
+    background-color: #ffe49c;
+    padding: 5px;
+    width: 260px;
+    border: none;
+    font-weight: 700;
+}
+
+.language1 {
+    background: none;
+    padding: 8px 15px;
+    border: none;
+}
+
+.language1 a {
+    color: #36c;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.language1 a:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.language1 p {
+    font-size: 13px;
+    color: #54595D;
+    margin-top: 5px;
+    font-weight: 400;
+}
+
+.language1:hover {
+    background-color: #EAECF0;
+    cursor: pointer;
+}
+
+.english1 {
+    position: absolute;
+    top: 180px;
+    left: 700px;
+}
+
+.english2 {
+    position: absolute;
+    top: 250px;
+    left: 650px;
+}
+
+.english3 {
+    position: absolute;
+    top: 320px;
+    left: 650px;
+}
+
+.english4 {
+    position: absolute;
+    top: 400px;
+    left: 670px;
+}
+
+.english5 {
+    position: absolute;
+    left: 730px;
+}
+
+.english6 {
+    position: absolute;
+    right: 700px;
+    top: 180px;
+}
+
+.english7 {
+    position: absolute;
+    right: 650px;
+    top: 250px;
+}
+
+.english8 {
+    position: absolute;
+    right: 650px;
+    top: 320px;
+}
+
+.english9 {
+    position: absolute;
+    right: 670px;
+    top: 400px;
+}
+
+.english10 {
+    position: absolute;
+    right: 730px;
+}
+
+
+.surprise-btn {
+    background-color: #ffe49c;
+    padding: 10px;
+    border: none;
+    width: 300px;
+    margin: 70px 20px 20px;
+    /* margin-top: 300px; */
+}
+
+.surprise-btn p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.surprise-btn span {
+    font-weight: 700;
+}
+.surprise-btn:hover{
+    border: 2px solid white;
+    background-color: black;
+    border-radius: 2px;
+    color: #36c;
+    cursor: pointer;
+}
+.learn{
+    margin-top: 10px;
+}
+.input{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+
+}
+.input input{
+    width: 380px;
+    height: 45px;
+    padding: 5px 10px;
+}
+.input select{
+    position: absolute;
+    right: 800px;
+    top: 10px;
+
+}
+.input button{
+    width: 50px;
+    background-color: #36c;
+}
+.input button i{
+    color: white;
+}
+.read{
+    margin-top: 20px;
+}
+.read button{
+    width: 300px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #36c;
+}
